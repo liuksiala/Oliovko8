@@ -2,7 +2,6 @@ package com.example.oliovko8;
 
 import android.os.Bundle;
 import android.view.View;
-import android.widget.Button;
 import android.widget.EditText;
 import android.widget.TextView;
 
@@ -15,8 +14,6 @@ import androidx.core.view.WindowInsetsCompat;
 public class MainActivity extends AppCompatActivity {
 
     private EditText EuroInput;
-    private Button USDButton;
-    private Button GDPButton;
     private TextView ResultText;
 
 
@@ -31,8 +28,6 @@ public class MainActivity extends AppCompatActivity {
             return insets;
         });
         EuroInput = findViewById(R.id.EuroInput);
-        USDButton = findViewById(R.id.USDButton);
-        GDPButton = findViewById(R.id.GDPButton);
         ResultText = findViewById(R.id.ResultText);
 
     }
